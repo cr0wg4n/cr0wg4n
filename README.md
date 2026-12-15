@@ -12,14 +12,16 @@ I’m someone who wants to contribute to software that matters. I’m a big fan 
 ## 📰 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Fight Against Your Demons](https://cr0wg4n.medium.com/fight-against-your-demons-c70080fc3a9d?source=rss-b402714ccae1------2)
-- [What I’ve learned from 2024, as a Software Developer](https://cr0wg4n.medium.com/what-ive-learned-from-2024-as-a-software-developer-7d1adf9cf5b3?source=rss-b402714ccae1------2)
-- [My experience at CLEI 2024](https://cr0wg4n.medium.com/clei-my-experience-storytime-and-guide-to-apply-09e0fa485dd2?source=rss-b402714ccae1------2)
-- [Do you need to land? &lpar;as a software developer&rpar;](https://cr0wg4n.medium.com/do-you-need-to-land-as-a-software-developer-1661fcb7d807?source=rss-b402714ccae1------2)
-- [Método UV para la fabricación de PCBs](https://cr0wg4n.medium.com/m%C3%A9todo-uv-para-la-fabricaci%C3%B3n-de-pcbs-601fcebfd17e?source=rss-b402714ccae1------2)
-- [Pinout nRF51822 board HW-651](https://cr0wg4n.medium.com/pinout-nrf51822-board-hw-651-78da2eda8894?source=rss-b402714ccae1------2)
-- [Fastuto: Instalar Docker en LMDE 5](https://cr0wg4n.medium.com/fastuto-instalar-docker-en-lmde-5-aa3b5ad5ec88?source=rss-b402714ccae1------2)
-- [Es un buen momento para hablar de ideales en el mundo del Software](https://cr0wg4n.medium.com/es-un-buen-momento-para-hablar-de-ideales-en-el-mundo-del-software-f8f618a6bfb6?source=rss-b402714ccae1------2)
+- [Masters of Sampling: Milo J, Daft Punk and the Software Industry in 2026](https://cr0wg4n.com/posts/masters-of-sampling-miloj-daft-punk/)
+- [Fight Against Your Demons](https://cr0wg4n.com/posts/fight-against-your-demons/)
+- [What I’ve learned from 2024, as a Software Developer](https://cr0wg4n.com/posts/what-ive-learned-from-2024-as-a-software-developer/)
+- [My experience at CLEI 2024](https://cr0wg4n.com/posts/my-experience-at-clei-2024/)
+- [Do you need to land? &lpar;as a software developer&rpar;](https://cr0wg4n.com/posts/do-you-need-to-land-as-a-software-developer/)
+- [Vue Design Patterns](https://cr0wg4n.com/posts/vue-design-patterns/)
+- [Método UV para la fabricación de PCBs](https://cr0wg4n.com/posts/metodo-uv-para-la-fabricacion-de-pcbs/)
+- [Pinout nRF51822 board HW-651](https://cr0wg4n.com/posts/pinout-nrf51822-board-hw-651/)
+- [Using localStorage with React Hooks](https://cr0wg4n.com/posts/using-localstorage-with-react-hooks/)
+- [What’s the problem with the CSURF package?](https://cr0wg4n.com/posts/whats-the-problem-with-the-csurf-package/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ More on [cr0wg4n.com](https://cr0wg4n.com)
